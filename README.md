@@ -118,7 +118,7 @@ AI-Based-Football-Tactical-Analyzer/
 ### 1. Tactical Dashboard
 Displays football tactical analysis, player positions, passing networks, and performance insights.
 
-![Tactical Dashboard](Screenshots/Tactical_Dashboard.png)
+![Tactical Dashboard](Tactical_Dashboard.png.jpeg)
 
 ### 2. Anomaly Detection
 Displays unusual patterns identified through Machine Learning-based anomaly detection.
