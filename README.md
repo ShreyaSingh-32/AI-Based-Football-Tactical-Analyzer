@@ -123,7 +123,7 @@ Displays football tactical analysis, player positions, passing networks, and per
 ### 2. Anomaly Detection
 Displays unusual patterns identified through Machine Learning-based anomaly detection.
 
-![Anomaly Detection](Screenshots/Anomaly_Detection.png)
+![Anomaly Detection](Anomaly_Detection.png.jpeg)
 
 ### 3. Cybersecurity Dashboard
 Displays application security features, authentication, dataset integrity, and access control.
