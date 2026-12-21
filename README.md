@@ -128,7 +128,7 @@ Displays unusual patterns identified through Machine Learning-based anomaly dete
 ### 3. Cybersecurity Dashboard
 Displays application security features, authentication, dataset integrity, and access control.
 
-![Cybersecurity Dashboard](Screenshots/Cybersecurity_Dashboard.png)
+![Cybersecurity Dashboard](Cybersecurity_Dashboard.png.jpeg)
 
 ### 4. Security Activity Log
 Displays recorded user activities, login attempts, and system monitoring information.
