@@ -133,7 +133,7 @@ Displays application security features, authentication, dataset integrity, and a
 ### 4. Security Activity Log
 Displays recorded user activities, login attempts, and system monitoring information.
 
-![Activity Log](Screenshots/Activity_Log.png)
+![Activity Log](Security_ActivityLog.png.jpeg)
 
 ## Dataset Description
 
